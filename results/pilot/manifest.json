@@ -1,0 +1,35 @@
+{
+  "config": {
+    "seed": 731,
+    "train": 240,
+    "test": 400,
+    "bootstrap": 4000
+  },
+  "policies": [
+    "latest",
+    "blind",
+    "linear",
+    "forest",
+    "linear_once",
+    "rule"
+  ],
+  "python": "3.12.16",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "system": "Linux",
+  "machine": "x86_64",
+  "fit_seconds": 0.47653192099997455,
+  "limit": null,
+  "hashes": {
+    "data/test.jsonl": "fa485969845d4fed3a10e742389b50c3e27eab3b2d5265b6c9cbda8e06fc2d23",
+    "data/train.jsonl": "7f4198a82fd1fb0f1f9b35a0dfe1191953c0586fc077beffdef8ae8d1d23598c",
+    "tracebench/grade.py": "fbfc4f601e7b67687b34e1a5b112b0b04332cfda1b8cdc16a87795f08adaf274",
+    "tracebench/policies.py": "c58b37278bf5ca3e95ec41f471f9dbf315c7cd3a78f7190d850e03f513948820",
+    "tracebench/run.py": "55c445286c7570228c92c89f875ebd91eb9056574b9a570280ef6cac9a48f1b3",
+    "tracebench/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tracebench/chat.py": "000e23e8c809b41cdb1b862e3adf905d060015403719a817ecd5e4adf3bd74d2",
+    "tracebench/tools.py": "c9a1aebea0fbfe4955d589d523668e20814dd8d676d21f8ab2961802e506c0db",
+    "tracebench/data.py": "6bf13f5f71e520d5c1f4e50031b5687c7f61310428df0ccb6b71e6f6248b75b6"
+  },
+  "seconds": 23.43223100099999
+}

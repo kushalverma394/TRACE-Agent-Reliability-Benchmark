@@ -1,0 +1,11 @@
+TRACE for Windows
+1. Extract the entire ZIP into a short local path, such as C:\Projects.
+2. Install 64-bit Python 3.12 with the Python launcher if needed.
+3. Double-click Run-TRACE.cmd. The first run needs internet to install packages.
+4. Look for "TRACE verification succeeded." Each run creates a new dated
+   directory in scratch with results in main. Open audit.png and spacing.png.
+5. If the launcher is missing, check py -3.12 -V in a terminal. If you already
+   have a Python 3.12 environment with the dependencies, run python reproduce.py.
+The portable runner compares text with normalized line endings. The timed
+fields are excluded. Results can vary with platform-specific numerical ties.
+The original Bash script is for Linux. No GitHub account or API key required.
